@@ -1,0 +1,7 @@
+node_modules/
+cdk.out/
+coverage/
+dist/
+.env
+*.log
+.DS_Store
